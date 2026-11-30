@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { getProjects } from './projects';
 
@@ -32,11 +33,18 @@ export default function CollectionPage({ kind }: CollectionProps) {
         <div className="archive-placeholders" aria-label="Projects">
           {getProjects(kind).map((project, index) => (
             <Link className={`archive-placeholder archive-placeholder-${index + 1}`} href={`/${kind}/${project.slug}`} key={project.slug}>
-              <div className="placeholder-art">
-                <span>ZENIX / {project.label}</span>
-                <strong>{project.title.toUpperCase()}</strong>
-                <small>PROJECT PREVIEW PLACEHOLDER</small>
-              </div>
+              {project.coverImage ? (
+                <div className="placeholder-art project-card-art">
+                  <Image src={project.coverImage} alt={project.title} fill sizes="(max-width: 700px) 50vw, 33vw" />
+                  <span>ZENIX / {project.label}</span>
+                </div>
+              ) : (
+                <div className="placeholder-art">
+                  <span>ZENIX / {project.label}</span>
+                  <strong>{project.title.toUpperCase()}</strong>
+                  <small>PROJECT PREVIEW PLACEHOLDER</small>
+                </div>
+              )}
               <div className="placeholder-caption"><span>{project.title}</span><span>{project.year}</span></div>
             </Link>
           ))}
