@@ -138,3 +138,26 @@ body{background:transparent;isolation:isolate}
 .site-cursor.has-label .site-cursor-label{opacity:1;transform:translateX(0)}
 @keyframes pixel-flame-flicker{from{transform:translateY(0) skewX(-2deg)}to{transform:translateY(-2px) skewX(2deg)}}
 @media(prefers-reduced-motion:reduce){.pixel-flame{animation:none!important}.site-cursor,.site-cursor-label{transition:none!important}}
+
+
+/* The Echoes Within — project-specific editorial presentation */
+.project-card-art{padding:0;isolation:isolate;background:#171c1d}
+.project-card-art>img{object-fit:cover;z-index:-1}
+.project-card-art>span{position:relative;z-index:1;padding:10px;color:#F2F0E9;text-shadow:0 1px 8px #000}
+.project-cover-figure,.project-gallery-figure{margin:0}
+.project-cover-image{position:relative;width:100%;max-width:1120px;aspect-ratio:4/5;max-height:1100px;margin:0 auto;background:#101415;overflow:hidden}
+.project-cover-image img{object-fit:contain}
+.project-cover-figure figcaption,.project-gallery-figure figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px 0 0;color:#85898B;font:10px/1.5 monospace;letter-spacing:.06em}
+.project-editorial-info,.project-editorial-process{display:grid;grid-template-columns:1fr 1fr;gap:8vw;padding:clamp(80px,13vh,150px) 0}
+.project-editorial-label h2,.project-editorial-process h2{font-size:clamp(3.5rem,8vw,8rem);line-height:.85;letter-spacing:-.08em;margin:22px 0 0}
+.project-editorial-label h2 em,.project-editorial-process h2 em{font-family:Georgia,serif;font-weight:400}
+.project-editorial-copy p{font:clamp(18px,2vw,26px)/1.45 Georgia,serif;max-width:650px;margin:0 0 24px}
+.project-editorial-copy .project-editorial-context{font:12px/1.7 monospace;color:#85898B}
+.project-editorial-copy strong{color:#F2F0E9;font-weight:400}
+.project-gallery-figure{max-width:850px;margin:0 auto clamp(80px,12vh,140px)}
+.project-gallery-image{position:relative;width:100%;aspect-ratio:4/5;background:#101415;overflow:hidden}
+.project-gallery-image img{object-fit:contain}
+@media(max-width:650px){
+  .project-editorial-info,.project-editorial-process{grid-template-columns:1fr;gap:28px}
+  .project-cover-figure figcaption,.project-gallery-figure figcaption{flex-direction:column;gap:4px}
+}
