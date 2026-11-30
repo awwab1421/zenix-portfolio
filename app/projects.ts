@@ -17,7 +17,34 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { slug: 'poster-study', title: 'Poster Study', category: 'Poster design / Typography', year: '2026', collection: 'personal', label: '01', description: 'A placeholder for the story behind this personal poster project. The concept, creative direction and process will be added when the real work is ready.', accent: '#D5FF00' },
+  {
+    slug: 'drive-forever',
+    title: 'Drive Forever',
+    category: 'Experimental conceptual poster design',
+    year: '2025',
+    collection: 'personal',
+    label: '01',
+    description: 'A nocturnal collision of two cinematic worlds, reimagined as an experimental poster.',
+    accent: '#E3313A',
+    coverImage: '/images/projects/drive-forever/drive.png',
+    galleryImages: [
+      {
+        src: '/images/projects/drive-forever/zoomed2.png',
+        alt: 'Drive Forever — close-up of the motorcycle, cobalt lighting and layered grain',
+        caption: 'Detail — the motorcycle, electric-blue lighting and hand-built surface texture.',
+      },
+      {
+        src: '/images/projects/drive-forever/zoomed.png',
+        alt: 'Drive Forever — close-up of the glowing title, rating details and print texture',
+        caption: 'Detail — custom title treatment, film-rating details and analog texture.',
+      },
+    ],
+    overview: 'Drive Forever is a self-initiated poster experiment that brings together the visual worlds of the anime film Akira and the film Drive. Set in a nocturnal, high-contrast atmosphere, the composition pairs a red-jacketed figure and a red sport motorcycle with electric-blue light, crimson accents and retro cinema details.',
+    process: 'I built the composition by manually manipulating multiple Akira stills alongside visual references, then developed the lighting, grain, surface weave, typography and layout in Photoshop. The glowing script title and condensed display type help pull the two cinematic influences into one deliberately tactile, late-night poster.',
+    role: 'Concept development, art direction, graphic design, typography, layout, image manipulation, compositing and texture treatment.',
+    tools: ['Adobe Photoshop'],
+    contextNote: 'A completed, self-initiated experimental project made in 2025 for personal exploration.',
+  },
   { slug: 'type-experiment', title: 'Type Experiment', category: 'Experimental typography', year: '2026', collection: 'personal', label: '02', description: 'A placeholder for an experimental type project. Add the idea, tools, process and final outcome here later.', accent: '#F04B45' },
   { slug: 'visual-play', title: 'Visual Play', category: 'Visual exploration', year: '2026', collection: 'personal', label: '03', description: 'A placeholder for a personal visual exploration. The full project description and artwork can be added later.', accent: '#4776C9' },
   {
