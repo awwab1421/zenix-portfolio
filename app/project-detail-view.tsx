@@ -27,9 +27,9 @@ export default function ProjectDetail({ project, previous, next, index, total }:
 
         <figure className="project-cover-figure">
           <div className="project-cover-image">
-            <Image src={project.coverImage} alt="The Echoes Within — wider poster composition with crimson drapery, pale flowers and atmospheric light" fill priority sizes="(max-width: 900px) 100vw, 92vw" />
+            <Image src={project.coverImage} alt={`${project.title} — main poster artwork`} fill priority sizes="(max-width: 900px) 100vw, 92vw" />
           </div>
-          <figcaption><span>01 / MAIN POSTER</span><span>THE ECHOES WITHIN — 2026</span></figcaption>
+          <figcaption><span>01 / MAIN POSTER</span><span>{project.title.toUpperCase()} — {project.year}</span></figcaption>
         </figure>
 
         <section className="project-editorial-info">
@@ -57,7 +57,7 @@ export default function ProjectDetail({ project, previous, next, index, total }:
             <div className="project-gallery-image">
               <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 100vw, 72vw" />
             </div>
-            <figcaption><span>0{imageIndex + 2} / ALTERNATE VERSION</span><span>{image.caption}</span></figcaption>
+            <figcaption><span>0{imageIndex + 2} / DETAIL IMAGE</span><span>{image.caption}</span></figcaption>
           </figure>
         ))}
 
