@@ -70,4 +70,3 @@ export default function ProjectDetail({ project, previous, next, index, total }:
     );
   }
 
-}
