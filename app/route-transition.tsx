@@ -26,6 +26,10 @@ export default function RouteTransition() {
   useEffect(() => {
     const handleClick = (event: MouseEvent) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      // On touch devices, let Next.js handle taps directly instead of delaying
+      // navigation behind the desktop shutter animation.
+      if (window.matchMedia('(hover: none) and (pointer: coarse)').matches) return;
+
       const target = event.target as HTMLElement | null;
       const anchor = target?.closest('a[href]') as HTMLAnchorElement | null;
       if (!anchor || anchor.target === '_blank' || anchor.hasAttribute('download')) return;
