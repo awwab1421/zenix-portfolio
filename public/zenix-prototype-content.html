@@ -268,6 +268,7 @@ html, body, main, main > section, footer {
   #ov{height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;
     -webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y;
     padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+  #ov .ov-details{padding-bottom:clamp(140px,28vh,240px)}
   #ov .b{position:sticky;bottom:0;z-index:5;gap:10px;padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));
     background:inherit}
   #ov button,#ov .b a{position:relative;z-index:6;min-height:48px;display:inline-flex;
@@ -394,7 +395,7 @@ document.querySelector('.links a[href="/work"]')?.addEventListener('click',e=>{
 
 /* project overlay */
 const ov=$('#ov');let cur=0,last=null;
-const fill=i=>{cur=(i+P.length)%P.length;const p=P[cur];ov.style.background=p.bg;ov.style.color=p.fg;ov.innerHTML=`<div class="pic">${art(p,cur)}</div><div><p class="m">N°0${cur+1} / ${p.c} / ${p.y}</p><h2 style="${p.s?`font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.025em;color:${p.ac}`:`font-variation-settings:${p.v}` }">${p.n}</h2><p>${p.description||''}</p>${p.project?`<p class="b"><a href="${p.project}" style="display:inline-block;border:1px solid currentColor;padding:.7rem 1.2rem">View full project ↗</a></p>`:''}<div class="b"><button data-p>Previous</button><button data-n>Next</button><button data-x>Close</button></div></div>`;ov.querySelector('[data-x]').focus()};
+const fill=i=>{cur=(i+P.length)%P.length;const p=P[cur];ov.style.background=p.bg;ov.style.color=p.fg;ov.innerHTML=`<div class="pic">${art(p,cur)}</div><div class="ov-details"><p class="m">N°0${cur+1} / ${p.c} / ${p.y}</p><h2 style="${p.s?`font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.025em;color:${p.ac}`:`font-variation-settings:${p.v}` }">${p.n}</h2><p>${p.description||''}</p>${p.project?`<p class="b"><a href="${p.project}" style="display:inline-block;border:1px solid currentColor;padding:.7rem 1.2rem">View full project ↗</a></p>`:''}<div class="b"><button data-p>Previous</button><button data-n>Next</button><button data-x>Close</button></div></div>`;ov.querySelector('[data-x]').focus()};
 let projectNavigationBusy=false;
 const navigateProject=(i,direction)=>{
   if(projectNavigationBusy||!ov.classList.contains('on'))return;
