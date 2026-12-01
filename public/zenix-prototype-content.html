@@ -249,7 +249,7 @@ html, body, main, main > section, footer {
 <script>
 const P=[
 {n:'The Echoes Within',c:'Conceptual poster',y:'2026',bg:'#25282B',fg:'#F2F0E9',ac:'#A52D3B',image:'/images/projects/the-echoes-within/the%20echoes%20within.png',description:'A conceptual poster for International Women’s Day 2026, centred on the difficult realities faced by Afghan women.',project:'/professional/the-echoes-within',L:['THE','ECHOES','WITHIN'],fs:118,g:[300,170,210],v:"'wdth' 150,'wght' 900"},
-{n:'Red Hours',c:'Portrait poster',y:'2026',bg:'#A3141C',fg:'#8BE9EC',ac:'#FF5A4D',L:['RED','HOURS'],fs:150,g:[120,330,190],v:"'wdth' 55,'wght' 900"},
+{n:'Angelique',c:'Editorial poster',y:'2024',bg:'#171216',fg:'#F7E9EE',ac:'#D98BA8',image:'/images/projects/angelique/337f5b5d9ae35678b019bad902c78a13.jpg',description:'A romantic botanical poster study pairing an Angelique pink tulip with an expressive editorial grid and oversized serif typography.',project:'/personal/angelique',L:['Angelique'],s:1,fs:124,g:[200,260,200]},
 {n:'Drive Forever',c:'Experimental poster',y:'2025',bg:'#10152D',fg:'#F2F0E9',ac:'#E3313A',image:'/images/projects/drive-forever/drive.png',description:'A nocturnal collision of the visual worlds of Akira and Drive, built as an experimental cinematic poster.',project:'/personal/drive-forever',L:['DRIVE','FOREVER'],fs:118,g:[200,300,230]},
 {n:'Overflowing',c:'Conceptual editorial',y:'2026',bg:'#17191B',fg:'#F2F0E9',ac:'#A9B8C2',image:'/images/projects/overflowing/overflowing.png',description:'A surreal editorial graphic study pairing a close-up eye, liquid-like distortion, chrome accents and bilingual text.',project:'/personal/overflowing',L:['OVER','FLOWING'],fs:118,g:[200,300,230]},
 {n:'Unraveling',c:'Conceptual poster',y:'2025',bg:'#101522',fg:'#F2F0E9',ac:'#E8A16D',image:'/images/projects/unraveling/unraveling%20self.png',description:'An introspective poster exploring the idea of unraveling your ideal self through expressive type, light and shadow.',project:'/personal/unraveling',L:['UNRAVEL','ING'],fs:118,g:[200,300,230]},
@@ -272,7 +272,7 @@ $('.lb').innerHTML=tiles();$('.ls').innerHTML=tiles();
 
 /* index + collage */
 const T=document.createDocumentFragment();
-$('#idx').innerHTML=P.map((p,i)=>`<li><a href="#" data-i="${i}" data-cursor="Open"><span class="n">0${i+1}</span><span class="t" style="${p.s?`font-family:var(--s);font-style:italic;font-weight:400`:`font-variation-settings:${p.v}`}">${p.n}</span><em>${p.c}</em><span class="y">${p.y}</span><span class="th">${art(p,i)}</span></a></li>`).join('');
+$('#idx').innerHTML=P.map((p,i)=>`<li><a href="#" data-i="${i}" data-cursor="Open"><span class="n">0${i+1}</span><span class="t" style="${p.s?`font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.025em;color:${p.ac}`:`font-variation-settings:${p.v}`}">${p.n}</span><em>${p.c}</em><span class="y">${p.y}</span><span class="th">${art(p,i)}</span></a></li>`).join('');
 $('#col').innerHTML=P.map((p,i)=>`<figure><a href="#" data-i="${i}" data-cursor="View"><div class="pic">${art(p,i)}</div><figcaption><b>${p.n}</b><span>${p.c}</span></figcaption></a></figure>`).join('');
 const pv=$('#pv');pv.innerHTML=P.map((p,i)=>`<div style="display:none">${art(p,i)}</div>`).join('');
 
@@ -298,7 +298,7 @@ document.querySelector('.links a[href="/work"]')?.addEventListener('click',e=>{
 
 /* project overlay */
 const ov=$('#ov');let cur=0,last=null;
-const fill=i=>{cur=(i+P.length)%P.length;const p=P[cur];ov.style.background=p.bg;ov.style.color=p.fg;ov.innerHTML=`<div class="pic">${art(p,cur)}</div><div><p class="m">N°0${cur+1} / ${p.c} / ${p.y}</p><h2 style="${p.s?"font-family:var(--s);font-style:italic;font-weight:400":`font-variation-settings:${p.v}` }">${p.n}</h2><p>${p.description||'Placeholder project text. Context, process and credits for this piece will sit here, with more large images below.'}</p>${p.project?`<p class="b"><a href="${p.project}" style="display:inline-block;border:1px solid currentColor;padding:.7rem 1.2rem">View full project ↗</a></p>`:''}<div class="b"><button data-p>Previous</button><button data-n>Next</button><button data-x>Close</button></div></div>`;ov.querySelector('[data-x]').focus()};
+const fill=i=>{cur=(i+P.length)%P.length;const p=P[cur];ov.style.background=p.bg;ov.style.color=p.fg;ov.innerHTML=`<div class="pic">${art(p,cur)}</div><div><p class="m">N°0${cur+1} / ${p.c} / ${p.y}</p><h2 style="${p.s?`font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.025em;color:${p.ac}`:`font-variation-settings:${p.v}` }">${p.n}</h2><p>${p.description||'Placeholder project text. Context, process and credits for this piece will sit here, with more large images below.'}</p>${p.project?`<p class="b"><a href="${p.project}" style="display:inline-block;border:1px solid currentColor;padding:.7rem 1.2rem">View full project ↗</a></p>`:''}<div class="b"><button data-p>Previous</button><button data-n>Next</button><button data-x>Close</button></div></div>`;ov.querySelector('[data-x]').focus()};
 let projectNavigationBusy=false;
 const navigateProject=(i,direction)=>{
   if(projectNavigationBusy||!ov.classList.contains('on'))return;
