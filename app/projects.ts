@@ -139,6 +139,46 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop 2020', 'Gemini'],
     contextNote: 'Originally made as a personal project and released around March 2026. Both poster variations were later acquired by a poster business.',
   },
+  ,
+  {
+    slug: 'zenix-07-football-jersey',
+    title: 'Zenix #07',
+    category: 'Sports Apparel / Football Jersey Design',
+    year: '2026',
+    collection: 'professional',
+    label: '02',
+    description: 'A custom football kit built from hand-drawn ornament, sharp athletic graphics and a little ZENIX identity.',
+    accent: '#D7D2C4',
+    coverImage: '/images/projects/jersey-1/FRONT.png',
+    galleryImages: [
+      {
+        src: '/images/projects/jersey-1/BACK.png',
+        alt: 'Zenix #07 — back view of the finished custom football jersey mockup',
+        caption: 'Back view — Zenix lettering and the bold 07 athletic number.',
+      },
+      {
+        src: '/images/projects/jersey-1/niloy jersey-01.png',
+        alt: 'Zenix #07 — front flat production layout with chest emblems and number',
+        caption: 'Front panel layout — crest, Z-mark and number placement.',
+      },
+      {
+        src: '/images/projects/jersey-1/niloy jersey-03.png',
+        alt: 'Zenix #07 — back flat production layout with Zenix lettering and number',
+        caption: 'Back panel layout — lettering, numbering and panel graphics.',
+      },
+      {
+        src: '/images/projects/jersey-1/niloy jersey-02.png',
+        alt: 'Zenix #07 — close-up of the hand-drawn navy and cream swirl pattern',
+        caption: 'Pattern detail — the hand-drawn organic motif.',
+      },
+    ],
+    overview: 'Designed in 2026 for a friend’s team, Zenix #07 is a custom football jersey built around a hand-drawn swirling pattern, deep navy and warm cream detailing, and a crisp athletic graphic system. The kit brings together a custom Z-style mark, a football crest, Zenix lettering and the number 07. The finished jersey was produced and worn in matches.',
+    process: 'I created the jersey artwork and layouts from scratch in Illustrator, drawing the organic pattern and building the supporting marks, crest, lettering, numbering and panel graphics by hand. I then moved into Photoshop to refine the artwork and create custom front and back mockups, bringing the flat designs into a more tangible kit presentation.',
+    role: 'Concept development, art direction, graphic design, typography, layout and composition, illustration, image manipulation, branding and custom mockup creation.',
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    contextNote: 'A completed professional project for a friend’s team. The manufactured kit was worn in matches, and the project led to three additional jersey projects.',
+  }
+
 ];
 
 export const getProjects = (collection: Project['collection']) =>
