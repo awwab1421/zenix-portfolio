@@ -201,7 +201,7 @@ body{background:transparent;isolation:isolate}
 .site-header-mark{display:block;flex:none;width:352px;height:105px;margin:0}
 .site-header-mark img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
 .site-header-word{display:block;color:#F2F0E9;font:900 clamp(1.65rem,3vw,2.45rem)/.85 'Anybody',Impact,'Arial Narrow',sans-serif;font-variation-settings:'wdth' 150,'wght' 900;letter-spacing:-.055em;transform:scaleX(1.12);transform-origin:left center;white-space:nowrap}
-.site-header-links{display:flex;gap:clamp(20px,3vw,42px);align-items:center;justify-content:flex-end;min-width:0;font:600 1.36rem/1 'IBM Plex Mono',monospace;letter-spacing:.055em;text-transform:uppercase;white-space:nowrap}
+.site-header-links{display:flex;gap:clamp(20px,3vw,42px);align-items:center;justify-content:flex-end;min-width:0;font:600 1.36rem/1 'Space Mono',ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase;white-space:nowrap}
 .site-header-links a{display:block;color:#F2F0E9;text-decoration:none;transition:transform .25s,color .2s;white-space:nowrap}
 .site-header-links a:nth-child(1){transform:rotate(-2.2deg) translateY(1px)}
 .site-header-links a:nth-child(2){transform:rotate(1.6deg) translateY(-2px)}
