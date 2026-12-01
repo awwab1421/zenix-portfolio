@@ -30,22 +30,14 @@ export default function CollectionPage({ kind }: CollectionProps) {
         <span className="collection-kicker">{item.label} — ZENIX</span>
         <h1 className="collection-title">{item.title}</h1>
         <p style={{maxWidth: '560px', color: '#85898B', fontSize: 'clamp(15px, 1.5vw, 19px)', lineHeight: 1.6, margin: '0 0 56px'}}>{item.description}</p>
-        <div className="archive-placeholders" aria-label="Projects">
+        <div className="archive-project-grid" aria-label="Projects">
           {getProjects(kind).map((project, index) => (
-            <Link className={`archive-placeholder archive-placeholder-${index + 1}`} href={`/${kind}/${project.slug}`} key={project.slug}>
-              {project.coverImage ? (
-                <div className="placeholder-art project-card-art">
-                  <Image src={project.coverImage} alt={project.title} fill sizes="(max-width: 700px) 50vw, 33vw" />
-                  <span>ZENIX / {project.label}</span>
-                </div>
-              ) : (
-                <div className="placeholder-art">
-                  <span>ZENIX / {project.label}</span>
-                  <strong>{project.title.toUpperCase()}</strong>
-                  <small>PROJECT PREVIEW PLACEHOLDER</small>
-                </div>
-              )}
-              <div className="placeholder-caption"><span>{project.title}</span><span>{project.year}</span></div>
+            <Link className={`archive-project-card archive-project-card-${index + 1}`} href={`/${kind}/${project.slug}`} key={project.slug}>
+              <div className="archive-project-art project-card-art">
+                <Image src={project.coverImage} alt={project.title} fill sizes="(max-width: 700px) 50vw, 33vw" />
+                <span>ZENIX / {project.label}</span>
+              </div>
+              <div className="archive-project-caption"><span>{project.title}</span><span>{project.year}</span></div>
             </Link>
           ))}
         </div>
