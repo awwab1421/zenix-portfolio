@@ -254,15 +254,26 @@ html, body, main, main > section, footer {
 }
 
 
-/* Phone index: keep project years on the far right without widening the page */
+/* Phone index: keep years right-aligned; never expose hover-preview artwork inline */
 @media (max-width:760px){
   #idx{width:100%;max-width:100%;min-width:0}
-  #idx a{width:100%;min-width:0;grid-template-columns:2rem minmax(0,1fr) auto 56px;gap:.55rem}
+  #idx a{width:100%;min-width:0;grid-template-columns:2rem minmax(0,1fr) auto;gap:.55rem}
   #idx .t{min-width:0;overflow-wrap:anywhere}
   #idx .y{display:block;justify-self:end;text-align:right;white-space:nowrap}
-  #idx .th{display:block;width:56px;min-width:0}
+  #idx .th{display:none !important}
 }
 
+/* Touch-friendly project preview: reliable scrolling and reachable controls */
+@media (max-width:760px){
+  #ov{height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;
+    -webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y;
+    padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+  #ov .b{position:sticky;bottom:0;z-index:5;gap:10px;padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));
+    background:inherit}
+  #ov button,#ov .b a{position:relative;z-index:6;min-height:48px;display:inline-flex;
+    align-items:center;justify-content:center;padding:12px 18px;touch-action:manipulation;
+    pointer-events:auto;-webkit-tap-highlight-color:rgba(213,255,0,.2)}
+}
 </style>
 
 <script type="importmap">
