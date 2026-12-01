@@ -442,7 +442,7 @@ nm.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')set(!nm.classList
 nm.addEventListener('focus',()=>set(true));nm.addEventListener('blur',()=>set(false));
 nm.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
 document.addEventListener('pointerdown',e=>{if(!nm.contains(e.target))set(false)})};
-pr.src='/images/nayel-face.svg'}
+pr.src='/images/nayel-face.png'}
 let raf=0,letterCenters=L.map(l=>{const r=l.getBoundingClientRect();return r.left+r.width/2});
 const requestFrame=()=>{if(!raf&&!document.hidden)raf=requestAnimationFrame(frame)};
 const updateLetterCenters=()=>{letterCenters=L.map(l=>{const r=l.getBoundingClientRect();return r.left+r.width/2})};
