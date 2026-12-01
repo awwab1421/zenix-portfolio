@@ -19,7 +19,7 @@ export default function ProjectDetail({ project, previous, next, index, total }:
           <Link href={`/${project.collection}`}>BACK TO ARCHIVE ↗</Link>
         </header>
 
-        <section className={`project-detail-heading project-editorial-heading${project.slug === "angelique" ? " project-angelique-heading" : ""}`}>
+        <section className={`project-detail-heading project-editorial-heading${project.slug === "angelique" ? " project-angelique-heading" : project.slug === "unraveling" ? " project-unraveling-heading" : project.slug === "drive-forever" ? " project-drive-forever-heading" : ""}`}>
           <span className="project-detail-kicker">ZENIX — {project.category} — {project.year}</span>
           <h1>{project.title}</h1>
           <p>{project.description}</p>
