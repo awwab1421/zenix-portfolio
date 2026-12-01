@@ -1,15 +1,12 @@
 import Link from 'next/link';
+import SiteHeader from '../site-header';
 
 export const metadata = { title: 'Work — ZENIX', description: 'Choose between personal and professional work by ZENIX.' };
 
 export default function WorkPage() {
   return (
     <main className="work-choice-page">
-      <header className="work-choice-top">
-        <Link href="/" aria-label="ZENIX home">ZENIX ↗</Link>
-        <span>WORK / 02 ARCHIVES</span>
-        <Link href="/">BACK TO HOME</Link>
-      </header>
+      <SiteHeader />
       <section className="work-choice-main">
         <span className="work-choice-kicker">THE WORK INDEX — ZENIX</span>
         <h1 className="work-choice-title">What are<br />you here <em>for?</em></h1>
