@@ -239,16 +239,16 @@ html, body, main, main > section, footer {
 
 
 /* Mobile artwork clustering + long-title sizing */
-@media(max-width:760px){
-  .wall .tl:nth-child(1){left:16% !important}
-  .wall .tl:nth-child(2){left:27% !important}
-  .wall .tl:nth-child(3){left:38% !important}
-  .wall .tl:nth-child(4){left:49% !important}
-  .wall .tl:nth-child(5){left:60% !important}
+@media screen and (max-width:760px){
+  .wall .lb .tl:nth-of-type(1),.wall .ls .tl:nth-of-type(1){left:18% !important;top:22% !important;width:25vw !important}
+  .wall .lb .tl:nth-of-type(2),.wall .ls .tl:nth-of-type(2){left:27% !important;top:42% !important;width:22vw !important}
+  .wall .lb .tl:nth-of-type(3),.wall .ls .tl:nth-of-type(3){left:36% !important;top:12% !important;width:24vw !important}
+  .wall .lb .tl:nth-of-type(4),.wall .ls .tl:nth-of-type(4){left:45% !important;top:52% !important;width:27vw !important}
+  .wall .lb .tl:nth-of-type(5),.wall .ls .tl:nth-of-type(5){left:54% !important;top:30% !important;width:21vw !important}
 }
 #idx li:nth-child(1) .t,
 #idx li:nth-child(6) .t{font-size:clamp(2rem,5.5vw,5.2rem)}
-@media(max-width:760px){
+@media screen and (max-width:760px){
   #idx li:nth-child(1) .t,
   #idx li:nth-child(6) .t{font-size:clamp(1.65rem,7.2vw,2.7rem)}
 }
