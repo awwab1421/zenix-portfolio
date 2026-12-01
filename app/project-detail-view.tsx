@@ -16,7 +16,7 @@ export default function ProjectDetail({ project, previous, next, index, total }:
         <SiteHeader />
         <div className="project-index-meta">{project.collection.toUpperCase()} / {count} OF {totalCount}</div>
 
-        <section className={`project-detail-heading project-editorial-heading${project.slug === "angelique" ? " project-angelique-heading" : project.slug === "unraveling" ? " project-unraveling-heading" : project.slug === "drive-forever" ? " project-drive-forever-heading" : ""}`}>
+        <section className={`project-detail-heading project-editorial-heading${project.slug === "angelique" ? " project-angelique-heading" : project.slug === "unraveling" ? " project-unraveling-heading" : project.slug === "drive-forever" ? " project-drive-forever-heading" : project.slug === "the-echoes-within" ? " project-echoes-heading" : project.slug === "the-walls-are-way-too-thin" ? " project-walls-heading" : ""}`}>
           <span className="project-detail-kicker">ZENIX — {project.category} — {project.year}</span>
           <h1>{project.title}</h1>
           <p>{project.description}</p>
