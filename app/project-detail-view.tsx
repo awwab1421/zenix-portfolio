@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Project } from './projects';
+import SiteHeader from './site-header';
 
 type Props = { project: Project; previous: Project; next: Project; index: number; total: number };
 
@@ -12,11 +13,8 @@ export default function ProjectDetail({ project, previous, next, index, total }:
 
   return (
       <main className="project-detail-page project-editorial-page">
-        <header className="project-detail-top">
-          <Link href="/" aria-label="ZENIX home">ZENIX ↗</Link>
-          <span>{project.collection.toUpperCase()} / {count} OF {totalCount}</span>
-          <Link href={`/${project.collection}`}>BACK TO ARCHIVE ↗</Link>
-        </header>
+        <SiteHeader />
+        <div className="project-index-meta">{project.collection.toUpperCase()} / {count} OF {totalCount}</div>
 
         <section className={`project-detail-heading project-editorial-heading${project.slug === "angelique" ? " project-angelique-heading" : project.slug === "unraveling" ? " project-unraveling-heading" : project.slug === "drive-forever" ? " project-drive-forever-heading" : ""}`}>
           <span className="project-detail-kicker">ZENIX — {project.category} — {project.year}</span>
