@@ -14,19 +14,19 @@ export default function SiteHeader() {
   }, []);
 
   return (
-    <header className={`site-header${compact ? ' is-compact' : ''}`}>
-      <Link className="site-header-brand" href="/" aria-label="ZENIX home">
-        <span className="site-header-mark">
-          <img src="/images/zenix-logo.svg" alt="" />
+    <div className={`nav${compact ? ' is-compact' : ''}`}>
+      <Link href="/#hero" className="brand" aria-label="ZENIX home">
+        <span className="mark">
+          <img src="/images/zenix-logo.svg" alt="" width="192" height="192" />
         </span>
-        <span className="site-header-word" aria-hidden="true">ZENIX</span>
+        <span className="brand-word" aria-hidden="true">ZENIX</span>
       </Link>
-      <nav className="site-header-links" aria-label="Main navigation">
+      <nav className="links" aria-label="Main">
         <Link href="/work">Work</Link>
         <Link href="/#collage">Collage</Link>
         <Link href="/#about">About</Link>
         <Link href="/#contact">Contact</Link>
       </nav>
-    </header>
+    </div>
   );
 }
