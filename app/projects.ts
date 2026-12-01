@@ -7,7 +7,7 @@ export type Project = {
   label: string;
   description: string;
   accent: string;
-  coverImage?: string;
+  coverImage: string;
   galleryImages?: { src: string; alt: string; caption: string }[];
   overview?: string;
   process?: string;
@@ -116,9 +116,7 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop'],
     contextNote: 'A completed, self-initiated hobby poster from 2024. The tulip photograph was sourced from Pinterest; the poster design and text layout were created by me.',
   },
-  { slug: 'type-experiment', title: 'Type Experiment', category: 'Experimental typography', year: '2026', collection: 'personal', label: '06', description: 'A placeholder for an experimental type project. Add the idea, tools, process and final outcome here later.', accent: '#F04B45' },
-  { slug: 'visual-play', title: 'Visual Play', category: 'Visual exploration', year: '2026', collection: 'personal', label: '07', description: 'A placeholder for a personal visual exploration. The full project description and artwork can be added later.', accent: '#4776C9' },
-  {
+remove personal placeholder projects  {
     slug: 'the-echoes-within',
     title: 'The Echoes Within',
     category: 'Conceptual / Thematic Poster Design',
@@ -141,9 +139,7 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop 2020', 'Gemini'],
     contextNote: 'Originally made as a personal project and released around March 2026. Both poster variations were later acquired by a poster business.',
   },
-  { slug: 'campaign-study', title: 'Campaign Study', category: 'Campaign design', year: '2026', collection: 'professional', label: '02', description: 'A placeholder for a campaign project. Add the brief, audience, creative approach and final applications later.', accent: '#F04B45' },
-  { slug: 'art-direction', title: 'Art Direction', category: 'Art direction', year: '2026', collection: 'professional', label: '03', description: 'A placeholder for an art direction project. The concept, collaborators, credits and visual assets will be added later.', accent: '#4776C9' },
-];
+remove professional placeholder projects];
 
 export const getProjects = (collection: Project['collection']) =>
   projects.filter((project) => project.collection === collection);
