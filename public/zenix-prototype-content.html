@@ -253,6 +253,16 @@ html, body, main, main > section, footer {
   #idx li:nth-child(6) .t{font-size:clamp(1.65rem,7.2vw,2.7rem)}
 }
 
+
+/* Phone index: keep project years on the far right without widening the page */
+@media (max-width:760px){
+  #idx{width:100%;max-width:100%;min-width:0}
+  #idx a{width:100%;min-width:0;grid-template-columns:2rem minmax(0,1fr) auto 56px;gap:.55rem}
+  #idx .t{min-width:0;overflow-wrap:anywhere}
+  #idx .y{display:block;justify-self:end;text-align:right;white-space:nowrap}
+  #idx .th{display:block;width:56px;min-width:0}
+}
+
 </style>
 
 <script type="importmap">
