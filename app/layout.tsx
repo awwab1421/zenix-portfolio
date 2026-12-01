@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: 'ZENIX — A creative alias by Nayel',
   description: 'Experimental typography, poster design and strange pictures from Dhaka.',
   applicationName: 'ZENIX',
+  icons: {
+    icon: [{ url: '/images/zenix-logo.svg', type: 'image/svg+xml' }],
+    shortcut: ['/images/zenix-logo.svg'],
+  },
 };
 
 export const viewport: Viewport = {
