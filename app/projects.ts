@@ -116,7 +116,7 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop'],
     contextNote: 'A completed, self-initiated hobby poster from 2024. The tulip photograph was sourced from Pinterest; the poster design and text layout were created by me.',
   },
-remove personal placeholder projects  {
+  {
     slug: 'the-echoes-within',
     title: 'The Echoes Within',
     category: 'Conceptual / Thematic Poster Design',
@@ -139,7 +139,7 @@ remove personal placeholder projects  {
     tools: ['Adobe Photoshop 2020', 'Gemini'],
     contextNote: 'Originally made as a personal project and released around March 2026. Both poster variations were later acquired by a poster business.',
   },
-remove professional placeholder projects];
+];
 
 export const getProjects = (collection: Project['collection']) =>
   projects.filter((project) => project.collection === collection);
