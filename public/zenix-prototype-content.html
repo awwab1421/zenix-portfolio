@@ -278,31 +278,31 @@ html, body, main, main > section, footer {
 
 /* Hero clock: perched beside the ZENIX wordmark */
 .clock.hero-clock{
-  right:clamp(28px,12vw,180px);
+  right:calc(clamp(28px,12vw,180px) - 25px);
   bottom:auto;
-  top:calc(50% - clamp(120px,12vw,190px));
-  transform:rotate(-6deg);
+  top:calc(50% - clamp(120px,12vw,190px) - 25px);
+  transform:rotate(6deg);
   transform-origin:70% 50%;
   animation:hero-clock-float 4.8s ease-in-out infinite;
   z-index:4;
 }
 @keyframes hero-clock-float{
-  0%,100%{transform:translateY(0) rotate(-6deg)}
-  50%{transform:translateY(-7px) rotate(-3.5deg)}
+  0%,100%{transform:translateY(0) rotate(6deg)}
+  50%{transform:translateY(-7px) rotate(3.5deg)}
 }
 @media(max-width:760px){
   .clock.hero-clock{
-    right:7%;
-    top:calc(50% - clamp(110px,25vw,145px));
+    right:calc(7% - 25px);
+    top:calc(50% - clamp(110px,25vw,145px) - 25px);
     padding:7px 10px;
     font-size:.6rem;
   }
 }
 @media(max-width:430px){
-  .clock.hero-clock{right:6%;top:calc(50% - 112px);font-size:.56rem}
+  .clock.hero-clock{right:calc(6% - 25px);top:calc(50% - 137px);font-size:.56rem}
 }
 @media(prefers-reduced-motion:reduce){
-  .clock.hero-clock{animation:none;transform:rotate(-5deg)}
+  .clock.hero-clock{animation:none;transform:rotate(5deg)}
 }
 </style>
 
