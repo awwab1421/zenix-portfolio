@@ -18,20 +18,29 @@ svg{display:block;width:100%;height:auto}
 :focus-visible{outline:2px solid var(--ac);outline-offset:3px}
 body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 .cur,.cur *{cursor:none!important}
-/* nav */
-.nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:78px;padding:8px clamp(16px,3vw,40px);pointer-events:none;background:linear-gradient(180deg,rgba(11,13,14,.96),rgba(11,13,14,.82));border-bottom:1px solid #ffffff20;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+/* Floating glass navigation */
+.nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);left:50%;z-index:50;width:calc(100% - 36px);min-height:86px;padding:10px clamp(22px,4vw,54px);display:flex;justify-content:space-between;align-items:center;gap:30px;transform:translateX(-50%);border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(16,19,19,.30);box-shadow:0 10px 38px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(18px) saturate(125%);-webkit-backdrop-filter:blur(18px) saturate(125%);pointer-events:none;transition:width .55s cubic-bezier(.2,.8,.2,1),min-height .45s ease,top .45s ease,padding .45s ease,background .45s ease,border-color .45s ease,box-shadow .45s ease}
 .nav>*{pointer-events:auto}
-.mark{display:block;flex:none;width:116px;height:58px;margin:0;transform:none;color:var(--ac)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex:none}
+.mark{display:block;flex:none;width:86px;height:62px;margin:0;transform:none;color:var(--ac)}
 .mark img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
-.links{display:flex;gap:clamp(16px,2.8vw,38px);align-items:center;font:500 .72rem var(--m);letter-spacing:.08em;text-transform:uppercase}
+.brand-word{display:block;color:var(--tx);font:900 clamp(1.65rem,3vw,2.45rem)/.85 var(--d);font-variation-settings:'wdth' 150,'wght' 900;letter-spacing:-.055em;transform:scaleX(1.12);transform-origin:left center}
+.links{display:flex;gap:clamp(20px,3vw,42px);align-items:center;font:600 .86rem var(--m);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .links a,.links span{display:block;transition:transform .25s,color .2s}
 .links :nth-child(1),.links :nth-child(2),.links :nth-child(3),.links :nth-child(4){transform:none}
 .links a:hover{transform:translateY(-2px);color:var(--ac)}
 .links .off{color:var(--mu)}
-.clock{font:400 .68rem var(--m);color:var(--mu);display:flex;gap:8px;align-items:center;margin:0;width:max-content;padding:8px 10px;background:rgba(255,255,255,.035);border:1px solid #ffffff20;border-radius:2px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);white-space:nowrap}
-.clock i{width:6px;height:6px;background:var(--ac);display:inline-block}
-@media(max-width:760px){.nav{min-height:66px;padding:7px 14px;gap:10px}.mark{width:82px;height:48px}.links{gap:clamp(9px,2.3vw,16px);font-size:.58rem}.clock{font-size:.58rem;padding:7px 8px}}
-@media(max-width:390px){.mark{width:68px}.links{gap:8px;font-size:.54rem}.clock{display:none}}
+.nav.is-compact{top:calc(env(safe-area-inset-top,0px) + 12px);width:min(60%,820px);min-height:70px;padding:7px 25px;background:rgba(16,19,19,.38);border-color:rgba(255,255,255,.2);box-shadow:0 12px 42px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.14)}
+.nav.is-compact .mark{width:62px;height:48px}
+.nav.is-compact .brand{gap:8px}
+.nav.is-compact .brand-word{font-size:clamp(1.35rem,2.1vw,1.8rem)}
+.nav.is-compact .links{gap:clamp(13px,2vw,25px);font-size:.72rem}
+.clock{position:absolute;right:clamp(18px,4vw,52px);bottom:78px;z-index:3;display:flex;gap:9px;align-items:center;width:max-content;padding:9px 12px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(11,13,14,.28);color:var(--mu);font:400 .7rem var(--m);white-space:nowrap;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.clock i{width:6px;height:6px;background:var(--ac);display:inline-block;box-shadow:0 0 8px #D5FF0080}
+@media(max-width:760px){.nav{top:calc(env(safe-area-inset-top,0px) + 8px);width:calc(100% - 20px);min-height:68px;padding:7px 15px;gap:12px}.brand{gap:6px}.mark{width:58px;height:48px}.brand-word{font-size:1.45rem;transform:scaleX(1.04)}.links{gap:clamp(9px,2vw,16px);font-size:.62rem}.nav.is-compact{width:calc(100% - 48px);min-height:62px;padding:6px 13px}.nav.is-compact .mark{width:48px;height:42px}.nav.is-compact .brand-word{font-size:1.25rem}.nav.is-compact .links{gap:clamp(8px,1.7vw,13px);font-size:.56rem}.clock{right:16px;bottom:58px;font-size:.62rem;padding:7px 10px}}
+@media(max-width:430px){.nav{gap:7px;padding-left:10px;padding-right:10px}.mark{width:46px;height:42px}.brand{gap:4px}.brand-word{font-size:1.2rem;letter-spacing:-.07em}.links{gap:8px;font-size:.53rem;letter-spacing:.035em}.nav.is-compact{width:calc(100% - 28px)}.nav.is-compact .mark{width:40px;height:38px}.nav.is-compact .brand-word{font-size:1.05rem}.nav.is-compact .links{gap:7px;font-size:.49rem}.clock{bottom:50px}}
+@media(max-width:360px){.brand-word{display:none}.nav.is-compact .brand-word{display:none}.links{gap:7px;font-size:.49rem}}
+@media(prefers-reduced-motion:reduce){.nav{transition:none}}
 /* hero */
 #hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
 .wall,.wall>div{position:absolute;inset:0}
@@ -183,16 +192,14 @@ html, body, main, main > section, footer {
 <body>
 <a href="#work" style="position:absolute;left:-999px" onfocus="this.style.left='8px'">Skip to work</a>
 <div class="nav">
-  <a href="#hero" class="mark" aria-label="ZENIX home"><img src="/images/zenix-logo.svg" alt="ZENIX" width="192" height="192"></a>
-  <div>
-    <nav class="links" aria-label="Main"><a href="/work">Work</a><a href="#collage" data-go>Collage</a><a href="#about" data-go>About</a><a href="#contact" data-go>Contact</a></nav>
-    <div class="clock"><i></i>Dhaka <span id="ck">--:--</span></div>
-  </div>
+  <a href="#hero" class="brand" aria-label="ZENIX home"><span class="mark"><img src="/images/zenix-logo.svg" alt="" width="192" height="192"></span><span class="brand-word" aria-hidden="true">ZENIX</span></a>
+  <nav class="links" aria-label="Main"><a href="/work">Work</a><a href="#collage" data-go>Collage</a><a href="#about" data-go>About</a><a href="#contact" data-go>Contact</a></nav>
 </div>
 
 <main>
 <section id="hero" style="padding:0">
   <div class="wall" aria-hidden="true"><div class="lb"></div><div class="ls"></div></div>
+  <div class="clock hero-clock"><i></i>Dhaka <span id="ck">--:--</span></div>
   <div class="in">
     <h1 id="wm" aria-label="ZENIX"><span class="l" style="--i:0" aria-hidden="true">Z</span><span class="l" style="--i:1" aria-hidden="true">E</span><span class="l" style="--i:2" aria-hidden="true">N</span><span class="l" style="--i:3" aria-hidden="true">I</span><span class="l x" style="--i:4" aria-hidden="true">X</span></h1>
     <p class="alias">a creative alias by <span class="nm" id="nm">awwab <em>‘nayel’</em> bin omar<img class="stk" alt="Portrait of Awwab ‘Nayel’ bin Omar" width="100"></span></p>
@@ -307,9 +314,13 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-i]');if(a)
 if(e.target.closest('[data-x]'))closeP();if(e.target.closest('[data-p]'))navigateProject(cur-1,-1);if(e.target.closest('[data-n]'))navigateProject(cur+1,1)});
 addEventListener('keydown',e=>{if(!ov.classList.contains('on'))return;if(e.key==='Escape'){if(!projectNavigationBusy)closeP();return}if(projectNavigationBusy)return;if(e.key==='ArrowLeft')navigateProject(cur-1,-1);if(e.key==='ArrowRight')navigateProject(cur+1,1)});
 
-/* clock */
+/* Dhaka clock + scroll-responsive glass navigation */
 const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dhaka',hour:'2-digit',minute:'2-digit',hour12:false});
 const tick=()=>$('#ck').textContent=f.format(new Date()),_=setInterval(tick,20000);tick();
+const nav=document.querySelector('.nav');
+const updateNav=()=>nav.classList.toggle('is-compact',window.scrollY>72);
+addEventListener('scroll',updateNav,{passive:true});
+updateNav();
 
 /* pointer-only effects */
 const hero=$('#hero'),L=[...document.querySelectorAll('.l')];
