@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import type { CSSProperties, MouseEvent } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
@@ -13,13 +14,13 @@ const items = [
 
 export default function SiteHeader() {
   const pathname = usePathname();
-  const navRef = useRef<HTMLElement>(null);
+  const navRef = useRef<HTMLElement | null>(null);
   const [open, setOpen] = useState(false);
   const [glare, setGlare] = useState({ x: '50%', y: '50%', opacity: 0 });
 
   const activeIndex = pathname === '/work' ? 0 : -1;
 
-  function handleMove(event: React.MouseEvent<HTMLElement>) {
+  function handleMove(event: MouseEvent<HTMLElement>) {
     const rect = navRef.current?.getBoundingClientRect();
     if (!rect) return;
     setGlare({
@@ -59,7 +60,7 @@ export default function SiteHeader() {
           '--glare-x': glare.x,
           '--glare-y': glare.y,
           '--glare-opacity': glare.opacity,
-        } as React.CSSProperties}
+        } as CSSProperties}
       >
         <div className="kinetic-links">
           {items.map((item, index) => (
