@@ -161,3 +161,6 @@ body{background:transparent;isolation:isolate}
   .project-editorial-info,.project-editorial-process{grid-template-columns:1fr;gap:28px}
   .project-cover-figure figcaption,.project-gallery-figure figcaption{flex-direction:column;gap:4px}
 }
+
+/* Angelique — softer, italic botanical title treatment */
+.project-angelique-heading h1{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.055em;color:#D98BA8;text-transform:none}
