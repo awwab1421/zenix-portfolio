@@ -237,6 +237,22 @@ html, body, main, main > section, footer {
   .nav.is-compact .links{gap:3px;font-size:.45rem}
 }
 
+
+/* Mobile artwork clustering + long-title sizing */
+@media(max-width:760px){
+  .wall .tl:nth-child(1){left:16% !important}
+  .wall .tl:nth-child(2){left:27% !important}
+  .wall .tl:nth-child(3){left:38% !important}
+  .wall .tl:nth-child(4){left:49% !important}
+  .wall .tl:nth-child(5){left:60% !important}
+}
+#idx li:nth-child(1) .t,
+#idx li:nth-child(7) .t{font-size:clamp(2rem,5.5vw,5.2rem)}
+@media(max-width:760px){
+  #idx li:nth-child(1) .t,
+  #idx li:nth-child(7) .t{font-size:clamp(1.65rem,7.2vw,2.7rem)}
+}
+
 </style>
 
 <script type="importmap">
