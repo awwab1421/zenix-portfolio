@@ -234,7 +234,7 @@ html, body, main, main > section, footer {
     </div>
     <div class="lk">
       <a href="https://www.instagram.com/zenix.xfx/" target="_blank" rel="noopener"><span>Instagram</span><b>@zenix.xfx</b></a>
-      <a href="mailto:awwabomar44@gmail.com"><span>Email</span><b>awwabomar44@gmail.com</b></a>
+      <a id="em" href="mailto:awwabomar44@gmail.com"><span>Email</span><b>awwabomar44@gmail.com</b></a>
     </div>
   </div>
 </section>
@@ -312,7 +312,7 @@ const tick=()=>$('#ck').textContent=f.format(new Date()),_=setInterval(tick,2000
 
 /* pointer-only effects */
 const hero=$('#hero'),L=[...document.querySelectorAll('.l')];
-let mx=-1,my=-1,sx=-600,sy=-600,px=0,py=0,qx=0,qy=0,hov=-1;
+let mx=-1,my=-1,sx=-600,sy=-600,px=innerWidth*.5,py=innerHeight*.2,qx=0,qy=0,hov=-1;
 const W=L.map(()=>100);
 if(FINE&&!RM){rootEl.classList.add('cur');
 addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;
@@ -322,7 +322,7 @@ $('#idx').addEventListener('focusout',()=>pv.classList.remove('on'));
 }
 /* contact config: put your email between the quotes, e.g. 'name@example.com' */
 const CONTACT={email:'awwabomar44@gmail.com'};
-{const em=$('#em');if(CONTACT.email){em.href='mailto:'+CONTACT.email;em.dataset.cursor='Email';em.classList.remove('ph-r');em.querySelector('b').textContent=CONTACT.email;em.querySelector('u').remove();const c=$('#cta');c.href=em.href;c.removeAttribute('target');$('.note').textContent='Opens your email app.'}}
+{const em=$('#em');if(em&&CONTACT.email){em.href='mailto:'+CONTACT.email;em.dataset.cursor='Email';em.classList.remove('ph-r');em.querySelector('b').textContent=CONTACT.email;em.querySelector('u')?.remove();const c=$('#cta');c.href=em.href;c.removeAttribute('target');$('.note').textContent='Opens your email app.'}}
 if(FINE&&!RM){const b=$('#cta');b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--bx',(e.clientX-r.left-r.width/2)*.1+'px');b.style.setProperty('--by',(e.clientY-r.top-r.height/2)*.18+'px')});b.addEventListener('pointerleave',()=>{b.style.setProperty('--bx','0px');b.style.setProperty('--by','0px')})}
 /* hidden sticker on the name. Needs the file /images/nayel-face.png; stays inert until it loads. */
 {const nm=$('#nm'),st=nm.querySelector('img'),pr=new Image(),set=v=>{nm.classList.toggle('on',v);nm.setAttribute('aria-expanded',v)};
