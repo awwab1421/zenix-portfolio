@@ -139,7 +139,6 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop 2020', 'Gemini'],
     contextNote: 'Originally made as a personal project and released around March 2026. Both poster variations were later acquired by a poster business.',
   },
-  ,
   {
     slug: 'zenix-07-football-jersey',
     title: 'Zenix #07',
