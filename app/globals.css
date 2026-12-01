@@ -85,7 +85,7 @@ body { overflow-x: hidden; overflow-y: auto; }
 .route-transition-curtain.reveal{animation:route-curtain-reveal .42s cubic-bezier(.7,0,.2,1) forwards}
 @keyframes route-curtain-cover{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
 @keyframes route-curtain-reveal{from{clip-path:inset(0)}to{clip-path:inset(0 0 100% 0)}}
-@media(prefers-reduced-motion:reduce){.route-transition-curtain{animation:none!important;display:none!important}.archive-placeholder .placeholder-art,.archive-placeholder .placeholder-art strong{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.route-transition-curtain{animation:none!important;display:none!important}}
 
 
 /* Animated Paper grain gradient — Work archive chooser only */
