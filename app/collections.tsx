@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { getProjects } from './projects';
+import SiteHeader from './site-header';
 
 type CollectionProps = { kind: 'personal' | 'professional' };
 
@@ -21,11 +22,7 @@ export default function CollectionPage({ kind }: CollectionProps) {
   const otherLabel = kind === 'personal' ? 'Professional work' : 'Personal work';
   return (
     <main className="collection-page">
-      <header className="collection-top">
-        <Link href="/" aria-label="ZENIX home">ZENIX ↗</Link>
-        <span>{item.number} / 02</span>
-        <Link href="/">BACK TO HOME</Link>
-      </header>
+      <SiteHeader />
       <section className="collection-main">
         <span className="collection-kicker">{item.label} — ZENIX</span>
         <h1 className="collection-title">{item.title}</h1>
