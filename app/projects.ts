@@ -116,7 +116,7 @@ export const projects: Project[] = [
     tools: ['Adobe Photoshop'],
     contextNote: 'A completed, self-initiated hobby poster from 2024. The tulip photograph was sourced from Pinterest; the poster design and text layout were created by me.',
   },
-  { slug: 'type-experiment', title: 'Type Experiment', category: 'Experimental typography', year: '2026', collection: 'personal', label: '06', description: 'A placeholder for an experimental type project. Add the idea, tools, process and final outcome here later.', accent: '#F04B45' },, category: 'Experimental typography', year: '2026', collection: 'personal', label: '05', description: 'A placeholder for an experimental type project. Add the idea, tools, process and final outcome here later.', accent: '#F04B45' },
+  { slug: 'type-experiment', title: 'Type Experiment', category: 'Experimental typography', year: '2026', collection: 'personal', label: '06', description: 'A placeholder for an experimental type project. Add the idea, tools, process and final outcome here later.', accent: '#F04B45' },
   { slug: 'visual-play', title: 'Visual Play', category: 'Visual exploration', year: '2026', collection: 'personal', label: '07', description: 'A placeholder for a personal visual exploration. The full project description and artwork can be added later.', accent: '#4776C9' },
   {
     slug: 'the-echoes-within',
