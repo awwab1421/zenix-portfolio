@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Serif:ital@0;1&display=swap');
 * { box-sizing: border-box; }
 html, body { width: 100%; min-height: 100%; margin: 0; padding: 0; background: transparent; }
 body { overflow-x: hidden; overflow-y: auto; }
@@ -164,3 +165,8 @@ body{background:transparent;isolation:isolate}
 
 /* Angelique — softer, italic botanical title treatment */
 .project-angelique-heading h1{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.055em;color:#D98BA8;text-transform:none}
+
+
+/* Project title treatments matched to each poster's typography */
+.project-unraveling-heading h1{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.045em;text-transform:none;color:#E8A16D;line-height:.82}
+.project-drive-forever-heading h1{font-family:'Anybody',Impact,'Arial Narrow',sans-serif;font-variation-settings:'wdth' 70,'wght' 900;font-weight:900;letter-spacing:-.095em;text-transform:uppercase;color:#E3313A;line-height:.78}
